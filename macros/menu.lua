@@ -2,8 +2,7 @@
 -- get input from each player
 local _random_id = "item_choice_random"
 
-local helper = wesnoth.require "lua/helper.lua"
-local T = helper.set_wml_tag_metatable {}
+local T = wml.tag
 local _ = wesnoth.textdomain "wesnoth"
 
 local _items_taken
